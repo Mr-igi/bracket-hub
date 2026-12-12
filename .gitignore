@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Tajne i lokalna podesavanja
+.env
+
+# Node / React
+node_modules/
+dist/
+
+# macOS i editor
+.DS_Store
+.vscode/
